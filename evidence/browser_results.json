@@ -1,0 +1,165 @@
+[
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "width": 375,
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 375,
+      "cardWidth": 351,
+      "centered": true,
+      "clientWidth": 375,
+      "doc": 375,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 12,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 12,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/chromium_375.png"
+  },
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "width": 600,
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 600,
+      "cardWidth": 576,
+      "centered": true,
+      "clientWidth": 600,
+      "doc": 600,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 12,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 12,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/chromium_600.png"
+  },
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "width": 1024,
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 1024,
+      "cardWidth": 600,
+      "centered": true,
+      "clientWidth": 1024,
+      "doc": 1024,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 212,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 212,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/chromium_1024.png"
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "width": 375,
+    "viewportMethod": "375px iframe container (desktop Windows Firefox min window width is 500px)",
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 375,
+      "cardWidth": 351,
+      "centered": true,
+      "clientWidth": 375,
+      "doc": 375,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 12,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 12,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/firefox_375.png"
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "width": 600,
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 600,
+      "cardWidth": 576,
+      "centered": true,
+      "clientWidth": 600,
+      "doc": 600,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 12,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 12,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/firefox_600.png"
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "width": 1024,
+    "pass": true,
+    "details": {
+      "align": "left",
+      "body": 1024,
+      "cardWidth": 600,
+      "centered": true,
+      "clientWidth": 1024,
+      "doc": 1024,
+      "images": [
+        true,
+        true
+      ],
+      "leftGap": 212,
+      "links": [
+        "pages/planner.html",
+        "pages/focus.html",
+        "pages/reflect.html"
+      ],
+      "rightGap": 212,
+      "stylesheets": 0
+    },
+    "screenshot": "evidence/firefox_1024.png"
+  }
+]

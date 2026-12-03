@@ -1,0 +1,56 @@
+[
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "destination": "pages/planner.html",
+    "expected": "Weekly planner",
+    "actual": "Weekly planner",
+    "overflow": false,
+    "pass": true
+  },
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "destination": "pages/focus.html",
+    "expected": "Focus guide",
+    "actual": "Focus guide",
+    "overflow": false,
+    "pass": true
+  },
+  {
+    "browser": "chromium",
+    "version": "158.0.8127.88",
+    "destination": "pages/reflect.html",
+    "expected": "Reflection guide",
+    "actual": "Reflection guide",
+    "overflow": false,
+    "pass": true
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "destination": "pages/planner.html",
+    "expected": "Weekly planner",
+    "actual": "Weekly planner",
+    "overflow": false,
+    "pass": true
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "destination": "pages/focus.html",
+    "expected": "Focus guide",
+    "actual": "Focus guide",
+    "overflow": false,
+    "pass": true
+  },
+  {
+    "browser": "firefox",
+    "version": "161.0.1",
+    "destination": "pages/reflect.html",
+    "expected": "Reflection guide",
+    "actual": "Reflection guide",
+    "overflow": false,
+    "pass": true
+  }
+]

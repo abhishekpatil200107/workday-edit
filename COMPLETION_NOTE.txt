@@ -1,0 +1,17 @@
+Pooja Choudhury Studio | Responsive HTML Newsletter (The Workday Edit / Issue 01)
+Job ID: xpxq3RSel6OMgSQfUZs8
+Assignment Ref: 2QIXytp5XkcfxDhN9S0hKnRfwOg2_xpxq3RSel6OMgSQfUZs8
+Confirmed Compensation: INR 624
+
+Delivered Outputs:
+- index.html: Commented, table-based responsive HTML email template using strictly inline CSS (zero <style> blocks, external stylesheets, JavaScript, or media queries), semantic text elements, fluid max-width 600px centered layout, and alt text on all images.
+- assets/: Optimized PNG images (logo.png 9,012 bytes; hero.png 26,279 bytes).
+- pages/: Bundled local CTA destination pages (planner.html, focus.html, reflect.html) with inline CSS.
+- TESTING.md: Documented Chrome (375/600/1024px) and Firefox (375/600/1024px) results, W3C Nu HTML Checker validation (0 errors, 0 warnings), fixes applied, and separate email-client compatibility risk notes for Gmail, Outlook, and Apple Mail.
+- evidence/: Viewport screenshots (chromium_375/600/1024.png, firefox_375/600/1024.png) and machine-readable JSON outputs (browser_results.json, cta_results.json, nu_validation.json).
+- README.md and SOURCE_CREDITS.txt.
+
+Limitations & Pre-Send Notes:
+- Gmail, Outlook, and Apple Mail rendering were NOT_TESTED directly; only local browser previews (Chrome and Firefox) and W3C Nu validation were executed. Send test emails through the target ESP before live distribution.
+- Relative local paths (pages/*.html and assets/*.png) are included for local browser verification and must be replaced with hosted absolute HTTPS URLs before sending live email.
+- On Windows, desktop Firefox enforces a 500px minimum top-level window width, so the Firefox 375px viewport check was verified inside an exact 375px iframe container served over 127.0.0.1.
